@@ -94,6 +94,15 @@ const config = {
           ]
         },
         {
+          text: 'Bridge Security',
+          collapsed: true,
+          dev: true,
+          items: [
+            { text: 'Overview', link: '/bridge-security/overview', dev: true },
+            { text: 'test page', link: '/bridge-security/test-page', dev: true },
+          ]
+        },
+        {
           text: 'Community Management',
           collapsed: true,
           items: [
