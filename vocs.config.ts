@@ -341,6 +341,14 @@ const config = {
           ]
         },
         {
+          text: 'Interesting fw',
+          collapsed: true,
+          dev: true,
+          items: [
+            { text: 'Overview', link: '/interesting-fw/overview', dev: true },
+          ]
+        },
+        {
           text: 'Monitoring',
           collapsed: true,
           items: [

@@ -870,6 +870,10 @@
       "Security Specialist",
       "Operations & Strategy"
     ],
+    "/interesting-fw/overview": [
+      "Security Specialist",
+      "DevOps"
+    ],
     "/intro/attack-surface": [
       "Security Specialist",
       "Operations & Strategy"
@@ -1570,6 +1574,7 @@
     "Runbooks": "runbooks",
     "Infrastructure": "infrastructure",
     "Domain & DNS Security": "domain-and-dns-security",
+    "Interesting fw": "interesting-fw",
     "Monitoring": "monitoring",
     "Multisig for Protocols": "multisig-for-protocols",
     "Multisig Administration": "multisig-for-protocols",
