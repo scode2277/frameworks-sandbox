@@ -1391,6 +1391,10 @@
       "Security Specialist",
       "DevOps"
     ],
+    "/tjynrbdvsctnybrfd/overview": [
+      "Engineer/Developer",
+      "Operations & Strategy"
+    ],
     "/treasury-operations/classification": [
       "Treasury Ops",
       "Operations",
@@ -1599,6 +1603,7 @@
     "Security Testing": "security-testing",
     "Supply Chain": "supply-chain",
     "Threat Modeling": "threat-modeling",
+    "tjynrbdvsctnybrfd": "tjynrbdvsctnybrfd",
     "Treasury Operations": "treasury-operations",
     "User and Team Security": "user-team-security",
     "Vulnerability Disclosure": "vulnerability-disclosure",
