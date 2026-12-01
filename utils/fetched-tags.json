@@ -1544,6 +1544,13 @@
     "/wallet-security/tools-and-resources": [
       "Engineer/Developer",
       "Security Specialist"
+    ],
+    "/ymntgfbdvsc/dsbanananrtn": [
+      "Engineer/Developer"
+    ],
+    "/ymntgfbdvsc/overview": [
+      "Operations & Strategy",
+      "SRE"
     ]
   },
   "sectionMappings": {
@@ -1604,6 +1611,7 @@
     "Vulnerability Disclosure": "vulnerability-disclosure",
     "Wallet Security": "wallet-security",
     "Signing & Verification": "signing-and-verification",
+    "ymntgfbdvsc": "ymntgfbdvsc",
     "Guides": "guides",
     "Account Management": "account-management",
     "SEAL Certifications": "certs",

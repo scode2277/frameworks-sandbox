@@ -652,6 +652,15 @@ const config = {
             { text: 'Tools & Resources', link: '/wallet-security/tools-and-resources' },
           ]
         },
+        {
+          text: 'ymntgfbdvsc',
+          collapsed: true,
+          dev: true,
+          items: [
+            { text: 'Overview', link: '/ymntgfbdvsc/overview', dev: true },
+            { text: 'dsbanananrtn', link: '/ymntgfbdvsc/dsbanananrtn', dev: true },
+          ]
+        },
       ]
     },
     {
