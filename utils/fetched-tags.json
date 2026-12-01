@@ -234,6 +234,10 @@
       "Security Specialist",
       "DevOps"
     ],
+    "/devsecops/interesting-page": [
+      "Engineer/Developer",
+      "Security Specialist"
+    ],
     "/devsecops/isolation/capability-based-isolation": [
       "Engineer/Developer",
       "Security Specialist",
